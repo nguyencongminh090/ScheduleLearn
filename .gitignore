@@ -1,0 +1,11 @@
+# Downloaded PDFs (large, re-fetchable from the log)
+papers/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Log working files
+logs/*.tmp

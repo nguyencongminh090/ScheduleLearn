@@ -1,0 +1,110 @@
+Title,Year,Venue,Topic Group
+A Survey of Knowledge Tracing: Models Variants and Applications,2021,arXiv (preprint),01 Surveys & Overview
+Knowledge Tracing: A Survey,2023,ACM Computing Surveys,01 Surveys & Overview
+Deep Learning Based Knowledge Tracing: A Review of the Literature,2025,ACM ICBDIE,01 Surveys & Overview
+Survey of Loss Augmented Knowledge Tracing,2025,arXiv,01 Surveys & Overview
+On the Interpretability of Deep Learning Based Models for Knowledge Tracing,2021,AAAI,01 Surveys & Overview
+Deep Knowledge Tracing,2015,NeurIPS,02 Deep KT
+Addressing Two Problems in Deep Knowledge Tracing via Prediction-Consistent Regularization,2018,ACM L@S,02 Deep KT
+Deep Knowledge Tracing and Dynamic Student Classification for Knowledge Tracing,2018,IEEE ICDM,02 Deep KT
+Exercise-Enhanced Sequential Modeling for Student Performance Prediction,2018,AAAI,02 Deep KT
+Learning Process-Consistent Knowledge Tracing,2021,ACM KDD,02 Deep KT
+Deep Knowledge Tracing with Learning Curves,2023,Frontiers in Psychology,02 Deep KT
+DKT-STDRL: Spatial and Temporal Representation Learning Enhanced Deep Knowledge Tracing,2023,IEEE/MDPI,02 Deep KT
+Revisiting Knowledge Tracing: A Simple and Powerful Model,2024,ACM Multimedia,02 Deep KT
+Knowledge Tracing: Modeling the Acquisition of Procedural Knowledge,1994,User Modeling and User-Adapted Interaction,03 Bayesian KT
+Individualized Bayesian Knowledge Tracing Models,2013,AIED (Springer),03 Bayesian KT
+Twenty-five Years of Bayesian Knowledge Tracing: A Systematic Review,2023,UMUAI (ACM/Springer),03 Bayesian KT
+SA-MBKT: Surrogate Model-assisted Multi-skills Bayesian Knowledge Tracing,2025,ACM TELO,03 Bayesian KT
+Improving Model Fairness with Time-Augmented Bayesian Knowledge Tracing,2024,ACM LAK,03 Bayesian KT
+An Introduction to Bayesian Knowledge Tracing with pyBKT,2023,Psych,03 Bayesian KT
+Dynamic Key-Value Memory Networks for Knowledge Tracing (DKVMN),2017,ACM WWW,04 Attention & Memory KT
+Knowledge Tracing with Sequential Key-Value Memory Networks (SKVMN),2019,ACM SIGIR,04 Attention & Memory KT
+A Self-Attentive Model for Knowledge Tracing (SAKT),2019,EDM,04 Attention & Memory KT
+RKT: Relation-Aware Self-Attention for Knowledge Tracing,2020,ACM CIKM,04 Attention & Memory KT
+Towards an Appropriate Query Key and Value Computation for Knowledge Tracing (SAINT),2020,ACM L@S,04 Attention & Memory KT
+SAINT+: Integrating Temporal Features for EdNet Correctness Prediction,2021,ACM LAK,04 Attention & Memory KT
+ELAKT: Enhancing Locality for Attentive Knowledge Tracing,2024,ACM TOIS,04 Attention & Memory KT
+AAKT: Enhancing Knowledge Tracing with Alternate Autoregressive Modeling,2024,IEEE TLT,04 Attention & Memory KT
+HiTSKT: A Hierarchical Transformer Model for Session-Aware Knowledge Tracing,2022,arXiv/IEEE,04 Attention & Memory KT
+Augmenting Knowledge Tracing by Considering Forgetting Behavior,2019,ACM WWW,05 Forgetting-Aware KT
+Deep Graph Memory Networks for Forgetting-Robust Knowledge Tracing (DGMN),2022,IEEE TKDE,05 Forgetting-Aware KT
+Temporal Cross-Effects in Knowledge Tracing (HawkesKT),2021,ACM WSDM,05 Forgetting-Aware KT
+Is There a Better Way to Forget? Modelling Memory Decay in Deep Knowledge Tracing,2025,IEEE TKDE / Knowledge-Based Systems,05 Forgetting-Aware KT
+Knowledge Tracing Model with Learning and Forgetting Behavior,2022,ACM CIKM,05 Forgetting-Aware KT
+Transformer-based Convolutional Forgetting Knowledge Tracking (TCFKT),2023,IEEE Access,05 Forgetting-Aware KT
+A Novel Framework for DKT via Gating-Controlled Forgetting and Learning Mechanisms,2022,Information Processing & Management,05 Forgetting-Aware KT
+Forgetting-aware Linear Bias for Attentive Knowledge Tracing,2023,ACM CIKM,05 Forgetting-Aware KT
+Studying Memory Decay and Spacing within Knowledge Tracing,2022,EDM,05 Forgetting-Aware KT
+DAS3H: Modeling Student Learning and Forgetting for Optimally Scheduling Distributed Practice,2019,EDM,06 IRT & Cognitive Diagnosis
+Deep-IRT: Make Deep Learning Based Knowledge Tracing Explainable Using Item Response Theory,2019,EDM,06 IRT & Cognitive Diagnosis
+Deep-IRT with Independent Student and Item Networks,2021,EDM,06 IRT & Cognitive Diagnosis
+Back to the Basics: Bayesian Extensions of IRT Outperform Neural Networks for Proficiency Estimation,2016,EDM,06 IRT & Cognitive Diagnosis
+Incorporating Item Response Theory into Knowledge Tracing,2021,AIED (Springer),06 IRT & Cognitive Diagnosis
+Neural Cognitive Diagnosis for Intelligent Education Systems (NCDM),2020,AAAI,06 IRT & Cognitive Diagnosis
+NeuralCD: A General Framework for Cognitive Diagnosis,2023,IEEE TKDE,06 IRT & Cognitive Diagnosis
+RCD: Relation Map Driven Cognitive Diagnosis for Intelligent Education Systems,2021,ACM SIGIR,06 IRT & Cognitive Diagnosis
+Graph-based Knowledge Tracing: Modeling Student Proficiency Using Graph Neural Network,2019,IEEE/WIC/ACM Web Intelligence,07 GNN-based KT
+JKT: A Joint Graph Convolutional Network Based Deep Knowledge Tracing,2021,Information Sciences,07 GNN-based KT
+GIKT: A Graph-Based Interaction Model for Knowledge Tracing,2021,ECML-PKDD (Springer),07 GNN-based KT
+HGKT: Introducing Problem Schema with Hierarchical Exercise Graph for Knowledge Tracing,2022,IEEE TLT,07 GNN-based KT
+Convolutional Knowledge Tracing: Modeling Individualization in Student Learning,2020,ACM SIGIR,07 GNN-based KT
+Improving Interpretability of Deep Sequential KT with Question-Centric Cognitive Representations,2023,AAAI,07 GNN-based KT
+Temporal Graph Neural Networks for Modeling Student Knowledge Evolution,2026,Algorithms (MDPI),07 GNN-based KT
+Enhancing Human Learning via Spaced Repetition Optimization (MEMORIZE),2019,PNAS,08 Spaced Repetition
+A Stochastic Shortest Path Algorithm for Optimizing Spaced Repetition Scheduling,2022,ACM KDD,08 Spaced Repetition
+Optimizing Spaced Repetition Schedule by Capturing the Dynamics of Memory,2023,IEEE TKDE,08 Spaced Repetition
+TADS: Learning Time-Aware Scheduling Policy with Dyna-Style Planning for Spaced Repetition,2020,ACM SIGIR,08 Spaced Repetition
+Adaptive Forgetting Curves for Spaced Repetition Language Learning,2020,AIED (Springer),08 Spaced Repetition
+Deep Reinforcement Learning of Marked Temporal Point Processes,2018,NeurIPS,08 Spaced Repetition
+DRL-SRS: A Deep Reinforcement Learning Approach for Optimizing Spaced Repetition Scheduling,2024,Applied Sciences (MDPI),08 Spaced Repetition
+A Trainable Spaced Repetition Model for Language Learning (HLR),2016,ACL,08 Spaced Repetition
+Improving Artificial Teachers by Considering How People Learn and Forget,2021,ACM IUI,08 Spaced Repetition
+Personalized Language Learning Using Spaced Repetition Scheduling,2024,AIED (Springer),08 Spaced Repetition
+Human-like Forgetting Curves in Deep Neural Networks,2025,arXiv,08 Spaced Repetition
+SM-2 Algorithm (SuperMemo),1990,SuperMemo World,09 Memory Models (SM-2 FSRS)
+FSRS: Free Spaced Repetition Scheduler,2022,open-spaced-repetition / ACM KDD,09 Memory Models (SM-2 FSRS)
+The Form of the Forgetting Curve and the Fate of Memories,2011,Journal of Mathematical Psychology,09 Memory Models (SM-2 FSRS)
+The Right Time to Learn: Mechanisms and Optimization of Spaced Learning,2016,Nature Reviews Neuroscience,09 Memory Models (SM-2 FSRS)
+Exercise Recommendation Based on Knowledge Concept Prediction,2020,Knowledge-Based Systems,10 Exercise & Review Recommendation
+EKT: Exercise-Aware Knowledge Tracing for Student Performance Prediction,2021,IEEE TKDE,10 Exercise & Review Recommendation
+ExRec: Personalized Exercise Recommendation with Semantically-Grounded Knowledge Tracing,2025,arXiv,10 Exercise & Review Recommendation
+NR4DER: Neural Re-ranking for Diversified Exercise Recommendation,2025,ACM SIGIR,10 Exercise & Review Recommendation
+Representation Learning of Auxiliary Concepts for Improved Student Modeling and Exercise Recommendation,2025,arXiv,10 Exercise & Review Recommendation
+Recommending Remedial Readings Using Student Knowledge State,2020,EDM,10 Exercise & Review Recommendation
+Adaptive Learning Path Navigation Based on Knowledge Tracing and Reinforcement Learning (ALPN),2023,arXiv,11 Adaptive Path & RL
+Reinforcement Learning for the Adaptive Scheduling of Educational Activities,2020,ACM CHI,11 Adaptive Path & RL
+Improving Knowledge Tracing with Collaborative Information (CoKT),2022,ACM WSDM,10 Exercise & Review Recommendation
+Knowledge Query Network for Knowledge Tracing: How Knowledge Interacts with Skills (KQN),2019,ACM LAK,11 Adaptive Path & RL
+Adaptive Deep Reinforcement Learning for Personalized Learning Pathways,2025,Computers in Human Behavior: AI,11 Adaptive Path & RL
+An Improved Adaptive Learning Path Recommendation Model Driven by Real-time Learning Analytics,2022,Journal of Computers in Education,11 Adaptive Path & RL
+Just-in-Time Adaptive Interventions (JITAIs) in Mobile Health: Key Components and Design Principles,2018,Annals of Behavioral Medicine,12 JITAI & Notification
+Mobile Health: The Coming Age of JITAI,2017,Frontiers in Psychiatry,12 JITAI & Notification
+Designing RL Algorithms for Digital Interventions: Pre-implementation Guidelines,2022,Algorithms,12 JITAI & Notification
+Reinforcement Learning to Send Reminders at Right Moments in Smartphone Exercise Application,2021,Frontiers / PMC,12 JITAI & Notification
+Assessing the Impact of Context Inference Error on RL Methods for JITAIs,2023,arXiv,12 JITAI & Notification
+Just-in-Time Adaptive Interventions: Where Are We Now and What Is Next?,2026,Annual Reviews Psychology,12 JITAI & Notification
+Personalized HeartSteps: A RL Algorithm for Optimizing Physical Activity,2019,arXiv / PMLR,12 JITAI & Notification
+Explainable Artificial Intelligence in Education,2022,Computers and Education: Artificial Intelligence,13 XAI for Education
+The Review of Studies on Explainable AI in Educational Research,2025,Journal of Educational Technology,13 XAI for Education
+Explaining Recommendations in E-learning: Effects on Adolescents Trust,2022,ACM IUI,13 XAI for Education
+Informative Feedback and Explainable AI-Based Recommendations to Support Students Self-regulation,2023,Technology Knowledge and Learning,13 XAI for Education
+A Question-centric Multi-experts Contrastive Learning Framework for KT,2025,ACM TKDD,15 Contrastive & LLM KT
+A Comprehensive Exploration of Personalized Learning in Smart Education,2024,ACM Survey,16 Personalized Learning
+Learning Analytics and Educational Data Mining: Towards Communication and Collaboration,2012,ACM LAK,14 Learning Analytics
+Utilising Learning Analytics to Support Study Success in Higher Education: A Systematic Review,2020,Educational Technology Research and Development,14 Learning Analytics
+A Survey of ML Approaches for Student Dropout Prediction in Online Courses,2020,ACM Computing Surveys,14 Learning Analytics
+A Systematic Meta-Review and Analysis of Learning Analytics Research,2021,Behaviour & Information Technology,14 Learning Analytics
+Cluster-Based Performance of Student Dropout Prediction in Moodle LMS,2023,ACM LAK,14 Learning Analytics
+Balancing Performance and Explainability in Academic Dropout Prediction,2024,IEEE TLT,14 Learning Analytics
+Contrastive Learning for Knowledge Tracing (CL4KT),2022,ACM WWW,15 Contrastive & LLM KT
+Tracing Knowledge Instead of Patterns: Stable Knowledge Tracing with Diagnostic Transformer,2023,ACM WWW,15 Contrastive & LLM KT
+Learning Behavior-Oriented Knowledge Tracing,2023,ACM KDD,15 Contrastive & LLM KT
+Self-supervised Graph Learning for Long-tailed Cognitive Diagnosis,2023,AAAI,06 IRT & Cognitive Diagnosis
+Inductive Cognitive Diagnosis for Fast Student Learning,2024,ACM WWW,06 IRT & Cognitive Diagnosis
+Boosting Neural Cognitive Diagnosis with Student Affective State Modeling,2024,AAAI,06 IRT & Cognitive Diagnosis
+Multi-Factors Aware Dual-Attentional Knowledge Tracing,2021,ACM CIKM,04 Attention & Memory KT
+DeepIRT with a Hypernetwork to Optimize the Degree of Forgetting of Past Data,2022,EDM,06 IRT & Cognitive Diagnosis
+A Deep Knowledge Tracing Model Based on Cognitive Assimilation and Item Response Theory,2025,Expert Systems with Applications,06 IRT & Cognitive Diagnosis
+Long Short-Term Attentional Neuro-Cognitive Diagnostic Model for Skill Growth Assessment,2024,Expert Systems with Applications,06 IRT & Cognitive Diagnosis
+ICD: A New Interpretable Cognitive Diagnosis Model for Intelligent Tutor Systems,2023,Expert Systems with Applications,06 IRT & Cognitive Diagnosis
